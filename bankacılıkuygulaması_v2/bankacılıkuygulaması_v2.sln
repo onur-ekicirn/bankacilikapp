@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "bankacılıkuygulaması_v2", "bankacılıkuygulaması_v2\bankacılıkuygulaması_v2.csproj", "{A8A41139-116E-46BB-8140-2D067A44DFB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A8A41139-116E-46BB-8140-2D067A44DFB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8A41139-116E-46BB-8140-2D067A44DFB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8A41139-116E-46BB-8140-2D067A44DFB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8A41139-116E-46BB-8140-2D067A44DFB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {925AF905-E7FD-446F-B9FB-65DDEE7DF95B}
+	EndGlobalSection
+EndGlobal
